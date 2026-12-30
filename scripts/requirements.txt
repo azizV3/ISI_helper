@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+asyncpg
+openai
+python-dotenv
+websockets        # only for the scripts in tests/
+httpx             # only for tests/test_mobile_api.py
