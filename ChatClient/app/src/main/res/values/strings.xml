@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Chat Client</string>
+
+    <string name="new_chat">New chat</string>
+    <string name="refresh">Refresh</string>
+    <string name="settings">Settings</string>
+    <string name="conversations">Conversations</string>
+    <string name="empty_title">How can I help you?</string>
+    <string name="empty_subtitle">Type a message below to start</string>
+    <string name="hint_message">Message</string>
+    <string name="send">Send</string>
+    <string name="stop">Stop</string>
+
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="copy">Copy</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_title">Delete conversation</string>
+    <string name="delete_message">Delete this conversation for good?</string>
+    <string name="error_title">Problem</string>
+    <string name="empty_message_toast">Write a message first</string>
+    <string name="copied">Copied</string>
+    <string name="busy_toast">Still answering, please wait</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="server_url_label">Server address</string>
+    <string name="server_url_help">Android Studio emulator: http://10.0.2.2:8000\nGenymotion emulator: http://10.0.3.2:8000\nReal phone: http://IP-OF-YOUR-PC:8000 (same Wi-Fi)</string>
+    <string name="test_connection">Test connection</string>
+    <string name="save">Save</string>
+    <string name="enter_url_toast">Enter the server address first</string>
+    <string name="connected_toast">Connected - model: %1$s</string>
+</resources>

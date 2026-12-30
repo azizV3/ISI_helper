@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#10A37F</color>
+    <color name="colorPrimaryDark">#0B7A5E</color>
+    <color name="colorAccent">#10A37F</color>
+
+    <color name="chatBackground">#F7F7F8</color>   <!-- light gray behind the bubbles -->
+    <color name="bubbleUser">#0D8A6B</color>       <!-- my bubbles: green, white text -->
+    <color name="bubbleBot">#FFFFFF</color>        <!-- bot bubbles: white with a thin border -->
+    <color name="bubbleBotBorder">#E0E0E0</color>
+    <color name="stopRed">#D32F2F</color>
+    <color name="textGray">#757575</color>
+</resources>
